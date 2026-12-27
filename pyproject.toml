@@ -1,0 +1,19 @@
+[project]
+name = "dbt-duckdb-local"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hitarth Zala", email = "zalahitarth2731@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt>=2.0.20",
+]
+
+[project.scripts]
+dbt-duckdb-local = "dbt_duckdb_local:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
