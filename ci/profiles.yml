@@ -3,5 +3,5 @@ analytics:
   outputs:
     prod:
       type: duckdb
-      path: C:/Hitarth/dbt/dbt_duckdb_local/data/prod.duckdb
+      path: ../data/prod.duckdb
       threads: 4   
